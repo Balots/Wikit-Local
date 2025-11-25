@@ -1,4 +1,4 @@
-# wikit for LocalGPT
+# wikit for [LocalGPT](https://github.com/PromtEngineer/localGPT)
 Wikit Plugin for GLPI — a lightweight and customizable web-based chat interface for interacting with Qwen3:8B or any compatible LLM backend.
 This plugin provides a ready-to-use chat UI with conversation history, Markdown rendering, loading indicators, fullscreen mode, and seamless API integration.
 
